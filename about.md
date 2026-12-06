@@ -6,7 +6,7 @@ permalink: /about/
 ---
 
 
-My name is Wan Muthalib. I have been a licensed insurance and takaful agent with AIA in Kuala Lumpur since 2015. I also work as a researcher at INCEIF University.
+My name is Wan Muthalib. I have been a licensed insurance and takaful agent with AIA in Kuala Lumpur since 2015.
 
 I write this site myself. It explains how medical cards, life cover, takaful and claims work, in plain English and Bahasa Melayu, based on questions clients ask me.
 
