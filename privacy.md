@@ -1,10 +1,10 @@
 ---
-layout: default
+layout: page
+heading: "Privacy"
 title: "Privacy"
 permalink: /privacy/
 ---
 
-# Privacy
 
 This site is a set of articles. It has no forms, no logins and no payments, and it does not ask you for any personal information.
 

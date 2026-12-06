@@ -1,10 +1,10 @@
 ---
-layout: default
+layout: page
+heading: "About this site"
 title: "About"
 permalink: /about/
 ---
 
-# About this site
 
 My name is Wan Muthalib. I have been a licensed insurance and takaful agent with AIA in Kuala Lumpur since 2015. I also work as a researcher at INCEIF University.
 
